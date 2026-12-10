@@ -1,0 +1,6 @@
+# Local secrets: never upload
+.env
+
+# System files
+.DS_Store
+Thumbs.db

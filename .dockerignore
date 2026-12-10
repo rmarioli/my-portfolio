@@ -1,6 +1,8 @@
 Dockerfile
 .dockerignore
 .git
+.gitignore
+.env
 *.txt
 !robots.txt
 Portfolio.html
